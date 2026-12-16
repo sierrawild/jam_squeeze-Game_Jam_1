@@ -1,8 +1,8 @@
 import pygame, math, random
 from pathlib import Path
 # Constants
-WIDTH, HEIGHT = 1920, 1080
-WIDTH, HEIGHT = WIDTH/2 , HEIGHT/2 # development only (to see the terminal)
+WIDTH, HEIGHT = 1200, 800
+# WIDTH, HEIGHT = WIDTH/2 , HEIGHT/2 # development only (to see the terminal)
 FPS = 60
 GAME_TIME = 20
 
@@ -17,13 +17,14 @@ pygame.mouse.set_visible(False)
 bg_surf = pygame.Surface((WIDTH, HEIGHT))
 bg_surf.fill("#EFFFF8")
 bg_size = 50
-for row in range(math.ceil(WIDTH/bg_size)):
-    for col in range(math.ceil(HEIGHT/bg_size)):
+dot_color = "#FFD5D5"
+for col in range(math.ceil(WIDTH/bg_size)+1):
+    for row in range(math.ceil(HEIGHT/bg_size)):
         # turo rudi patern
-        if col % 2 == 0:
-            pygame.draw.aacircle(bg_surf, "#FF7878", (row*bg_size+bg_size/3,col*bg_size+bg_size/3), bg_size/3)
+        if row % 2 == 0:
+            pygame.draw.aacircle(bg_surf, dot_color, (col*bg_size+bg_size/3,row*bg_size+bg_size/3), bg_size/3)
         else:
-            pygame.draw.aacircle(bg_surf, "#FF7878", ((row*bg_size-bg_size/2)+bg_size/3,col*bg_size+bg_size/3), bg_size/3)
+            pygame.draw.aacircle(bg_surf, dot_color, ((col*bg_size-bg_size/2)+bg_size/3,row*bg_size+bg_size/3), bg_size/3)
 
 # end menu
 score_screen = pygame.Surface((WIDTH,HEIGHT), pygame.SRCALPHA)
