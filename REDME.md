@@ -7,6 +7,17 @@
 #### Game jam website (not sure how long this will be online)
 https://nik.horse/igda-game-jam-1
 
+# Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/image.png" alt="Jam Squeeze gameplay" width="90%">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/PXL_20261216_135507829.jpg" alt="Jam Squeeze at the game jam" width="45%">
+  <img src="assets/screenshots/PXL_20261216_154551194.jpg" alt="Game jam participant" width="45%">
+</p>
+
 
 # Game Design document GDD
 
