@@ -1,7 +1,7 @@
 import pygame, math, random
 from pathlib import Path
 # Constants
-WIDTH, HEIGHT = 1200, 800
+WIDTH, HEIGHT = 1300, 800
 # WIDTH, HEIGHT = WIDTH/2 , HEIGHT/2 # development only (to see the terminal)
 FPS = 60
 GAME_TIME = 20
@@ -269,6 +269,8 @@ while running:
                 running = False
             if event.key == pygame.K_SPACE:
                 playing = not playing
+                score_screen.fill((0,0,0,0))
+                score_screen.fill("#00FF8C40")
             if event.key == pygame.K_r:
                 time_left, playing = restart_game(GAME_TIME, food_sprites, spawn_fruits, fruits, jars, game_timer)
 
