@@ -280,6 +280,7 @@ while running:
         # fruit respaw
         if len(fruits) <= 0:
             spawn_fruits(5,0.1, food_sprites, fruits)
+            time_left += 3
         # scoring point's
         for jar in jars:
             if player1.squezzing_jam and jar.jam_drop.colliderect(player1.rect):
